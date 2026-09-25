@@ -31,7 +31,7 @@ Steps to create a compartment from the OCI Console :
 
 > Login to the Oracle Cloud Console
 
-> Open the Navigation Menu (☰)
+> Open the Burger / Navigation Menu (☰)
 
 
 <img width="1671" height="973" alt="Screenshot 2026-09-25 at 2 18 39 PM" src="https://github.com/user-attachments/assets/07c967e9-373b-4652-a7f7-1207706875c9" />
